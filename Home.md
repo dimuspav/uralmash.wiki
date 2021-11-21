@@ -1,4 +1,4 @@
-`    // Start is called before the first frame update
+`
     [SerializeField] float distance;
     [SerializeField] float speedMove;
  
